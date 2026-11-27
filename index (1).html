@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#87CEEB">
+<title>A Little Smile For Gauri ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#87CEEB;--white:#fff;--pink:#FFD6E7;--soft:#DFF4FF;--navy:#23415C;
+ --glass:rgba(255,255,255,.62);--pinkglow:0 0 22px rgba(255,170,205,.65)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:'Kalam',cursive;color:var(--navy);overflow:hidden;
+ background:radial-gradient(circle at 50% 8%,#fff 0,rgba(255,255,255,0) 45%),linear-gradient(180deg,#a9dcf3 0%,var(--sky) 38%,var(--soft) 78%,#fff 100%)}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+/* clouds */
+.clouds{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.cl{position:absolute;left:-40vw;height:60px;width:170px;background:#fff;border-radius:60px;opacity:.85;filter:drop-shadow(0 6px 14px rgba(120,180,220,.35));animation:drift linear infinite}
+.cl::before,.cl::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cl::before{width:78px;height:78px;left:24px;top:-38px}.cl::after{width:58px;height:58px;left:86px;top:-26px}
+.c1{top:7%;animation-duration:90s}.c2{top:30%;transform:scale(.7);animation-duration:120s;animation-delay:-50s;opacity:.7}
+.c3{top:62%;transform:scale(1.15);animation-duration:150s;animation-delay:-90s;opacity:.6}.c4{top:82%;transform:scale(.8);animation-duration:110s;animation-delay:-20s;opacity:.8}
+@keyframes drift{to{left:130vw}}
+/* hearts */
+#hearts{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.h{position:absolute;bottom:-40px;opacity:0;animation:rise linear forwards;text-shadow:0 0 8px rgba(255,255,255,.9),0 0 14px rgba(255,170,205,.55)}
+@keyframes rise{10%{opacity:.9}100%{transform:translate(var(--dx),-110vh) rotate(var(--r));opacity:0}}
+main{position:relative;z-index:2;height:100%}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+ padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom));text-align:center;
+ opacity:0;visibility:hidden;transform:scale(.96);transition:opacity .9s,transform .9s,visibility .9s;overflow-y:auto}
+.screen.active{opacity:1;visibility:visible;transform:none}
+.script{font-family:'Dancing Script',cursive;font-weight:700;line-height:1.15;color:var(--navy);
+ text-shadow:0 2px 0 #fff,0 0 26px rgba(255,255,255,.95),0 0 18px rgba(255,170,205,.45)}
+.big{font-size:clamp(2.6rem,12vw,4.6rem)}.mid{font-size:clamp(1.8rem,8vw,2.8rem)}
+.soft{font-size:1.25rem;line-height:1.6;max-width:30ch;padding:12px 20px;border-radius:22px;
+ background:var(--glass);border:1px solid #fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 28px rgba(80,150,200,.2)}
+.tiny{font-size:.85rem;opacity:.7}
+.hidden{display:none!important}
+.halo{position:absolute;width:min(86vw,380px);aspect-ratio:1;border-radius:50%;z-index:-1;
+ background:radial-gradient(circle,#fff 0,rgba(255,255,255,.65) 40%,rgba(255,214,231,.35) 62%,transparent 72%);animation:breathe 5s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.08);opacity:.85}}
+.btn{font:700 1.1rem 'Kalam',cursive;color:var(--navy);background:linear-gradient(135deg,#fff 0,var(--pink) 100%);border:1.5px solid #fff;border-radius:999px;
+ padding:15px 30px;box-shadow:var(--pinkglow),0 8px 22px rgba(80,150,200,.3);cursor:pointer;transition:transform .2s}
+.btn:active{transform:scale(.94)}
+.btn.ghost{background:var(--glass);box-shadow:0 8px 22px rgba(80,150,200,.25)}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.06);box-shadow:0 0 36px rgba(255,150,195,.9),0 8px 26px rgba(80,150,200,.35)}}
+.btn:focus-visible,.gift:focus-visible,.card:focus-visible,.music:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.music{position:fixed;z-index:5;top:max(14px,env(safe-area-inset-top));right:14px;width:44px;height:44px;border-radius:50%;
+ border:1.5px solid #fff;background:var(--glass);color:var(--navy);font-size:1.3rem;cursor:pointer;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 4px 14px rgba(80,150,200,.3)}
+.music.on{background:var(--pink);animation:pulse 2.4s infinite}
+/* love letter */
+.paper{position:relative;width:min(100%,430px);padding:10px;border-radius:26px;background:linear-gradient(160deg,#fff,var(--soft));
+ border:2px solid var(--sky);box-shadow:0 0 0 6px rgba(255,255,255,.55),0 18px 50px rgba(70,140,190,.35),var(--pinkglow)}
+.dec{position:absolute;z-index:2;font-size:1.5rem;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(80,150,200,.3)}
+.tl{top:-14px;left:-10px;color:#f7a6c6}.tr{top:-14px;right:-10px;color:var(--sky)}.bl{bottom:-14px;left:-10px;color:var(--sky)}.br{bottom:-14px;right:-10px;color:#f7a6c6}
+.letter{max-height:66vh;overflow-y:auto;text-align:left;font-size:1.18rem;line-height:32px;padding:14px 18px 14px 34px;border-radius:18px;
+ background:repeating-linear-gradient(#fff 0 31px,#d5eefb 31px 32px);position:relative;white-space:pre-wrap;scrollbar-width:none;
+ border-left:2px solid var(--pink)}
+.letter::after{content:"|";color:#f19ac0;animation:blink 1s steps(1) infinite}.letter.done::after{content:""}
+@keyframes blink{50%{opacity:0}}
+/* cards */
+.stack{position:relative;width:min(80vw,320px);height:270px}
+.card{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:28px;font-size:1.5rem;line-height:1.4;
+ font-weight:700;color:var(--navy);border-radius:28px;cursor:pointer;font-family:'Kalam',cursive;
+ background:linear-gradient(150deg,rgba(255,255,255,.9),rgba(223,244,255,.75));border:2px solid #fff;
+ backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 16px 40px rgba(70,140,190,.35);
+ transition:transform .7s cubic-bezier(.5,-.3,.5,1.2),opacity .7s}
+.card::before{content:"♥";position:absolute;top:12px;right:18px;font-size:1.1rem;color:#f7a6c6;text-shadow:var(--pinkglow)}
+.card:nth-child(even){border-color:var(--sky)}
+.card.gone{transform:translate(120vw,-40px) rotate(24deg);opacity:0}
+/* gift */
+.gift{position:relative;width:170px;height:170px;background:none;border:0;cursor:pointer;animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(-3deg)}}
+.rays{position:absolute;left:50%;top:50%;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;z-index:-1;
+ background:repeating-conic-gradient(rgba(255,255,255,.75) 0 10deg,transparent 10deg 30deg);
+ -webkit-mask:radial-gradient(circle,#000 20%,transparent 70%);mask:radial-gradient(circle,#000 20%,transparent 70%);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.box{position:absolute;left:14px;right:14px;bottom:0;height:105px;border-radius:12px;background:linear-gradient(#a9dcf3,var(--sky));border:2px solid #fff;box-shadow:0 0 34px rgba(255,255,255,.95),0 10px 24px rgba(70,140,190,.4)}
+.lid{position:absolute;left:4px;right:4px;top:26px;height:42px;border-radius:12px;background:linear-gradient(#fff,var(--soft));border:2px solid var(--sky);z-index:2;transition:transform .8s}
+.ribbon{position:absolute;left:50%;margin-left:-13px;width:26px;top:26px;bottom:0;background:var(--pink);z-index:3;box-shadow:var(--pinkglow)}
+.ribbon::before{content:"🎀";position:absolute;top:-30px;left:50%;transform:translateX(-50%);font-size:2.2rem}
+.gift.open{animation:none;pointer-events:none;transform:scale(.55)}.gift.open .lid{transform:translate(40px,-90px) rotate(30deg);opacity:0}
+.reveal{display:flex;flex-direction:column;align-items:center;gap:18px;animation:pop .9s cubic-bezier(.2,1.5,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+.bigheart{font-size:4.5rem;animation:beat 1.2s infinite;filter:drop-shadow(0 0 16px rgba(255,150,195,.8))}
+@keyframes beat{20%{transform:scale(1.25)}40%{transform:scale(1)}60%{transform:scale(1.18)}}
+@media (max-width:360px){.letter{font-size:1.05rem}.card{font-size:1.3rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+
+</style>
+</head>
+<body>
+<div class="clouds" aria-hidden="true"><i class="cl c1"></i><i class="cl c2"></i><i class="cl c3"></i><i class="cl c4"></i></div>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div id="hearts" aria-hidden="true"></div>
+<button id="music" class="music" aria-label="Play music" title="Soft music">♪</button>
+
+<main>
+  <section class="screen active" id="s1">
+    <div class="halo" aria-hidden="true"></div>
+    <p class="script big">Hey Gauri! ❤️</p>
+    <p class="soft">Someone has a little surprise for you...</p>
+    <button class="btn pulse" data-next="s2">Open Your Little Surprise 💗</button>
+  </section>
+
+  <section class="screen" id="s2">
+    <div class="paper"><span class="dec tl">♥</span><span class="dec tr">❀</span><span class="dec bl">❀</span><span class="dec br">♥</span><div class="letter" id="letter" aria-live="polite"></div></div>
+    <button class="btn hidden" id="toCards" data-next="s3">See your little reminders 🌸</button>
+    <p class="tiny" id="skipHint">tap the letter to show it all</p>
+  </section>
+
+  <section class="screen" id="s3">
+    <p class="script mid">Little Reminders 🌸</p>
+    <div class="stack" id="stack"></div>
+    <p class="tiny" id="cardHint">tap a card</p>
+    <button class="btn hidden" id="toGift" data-next="s4">One more thing... 🎁</button>
+  </section>
+
+  <section class="screen" id="s4">
+    <p class="script mid" id="giftTitle">One more surprise for you, Gauri! 🎁</p>
+    <button class="gift" id="gift" aria-label="Open the gift">
+      <span class="rays"></span><span class="lid"></span><span class="box"></span><span class="ribbon"></span>
+    </button>
+    <div class="reveal hidden" id="reveal">
+      <div class="bigheart">❤️</div>
+      <p class="script mid">Your only task today is to SMILE! ❤️</p>
+      <p class="soft">No tension, no unnecessary thoughts.<br>Just be happy and keep shining!</p>
+      <button class="btn pulse" id="smile">Send a Smile 😊</button>
+    </div>
+  </section>
+
+  <section class="screen" id="s5">
+    <div class="bigheart">🥹</div>
+    <p class="script big">Mission Successful!<br>Gauri Smiled! 🥹❤️</p>
+    <button class="btn ghost" id="again">Read it again 💗</button>
+  </section>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- Stars canvas ---------- */
+const cv = $('#sky'), cx = cv.getContext('2d'); let stars = [];
+function size(){cv.width=innerWidth;cv.height=innerHeight;
+  stars=Array.from({length:Math.min(110,innerWidth/4)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.8+.4,p:Math.random()*6,k:Math.random()<.15}));}
+function draw(t){cx.clearRect(0,0,cv.width,cv.height);
+  for(const s of stars){const a=.35+.65*Math.abs(Math.sin(t/900+s.p));
+    cx.beginPath();cx.fillStyle=s.k?`rgba(255,214,231,${a})`:`rgba(255,255,255,${a})`;cx.shadowColor=s.k?'#ffb3d1':'#ffffff';cx.shadowBlur=12;cx.arc(s.x,s.y,s.r,0,7);cx.fill();}
+  if(!reduce)requestAnimationFrame(draw);}
+addEventListener('resize',size);size();requestAnimationFrame(draw);
+
+/* ---------- Floating hearts ---------- */
+const hearts=$('#hearts'), glyphs=['♥','♥','♥','♥','❀'],cols=['#87CEEB','#FFFFFF','#FFD6E7','#87CEEB','#FFFFFF'];
+function heart(x,burst){const e=document.createElement('span');e.className='h';e.textContent=glyphs[Math.random()*glyphs.length|0];e.style.color=cols[Math.random()*cols.length|0];
+  e.style.left=(x??Math.random()*100)+'vw';e.style.fontSize=(12+Math.random()*22)+'px';
+  e.style.setProperty('--dx',(Math.random()*80-40)+'px');e.style.setProperty('--r',(Math.random()*60-30)+'deg');
+  e.style.animationDuration=(burst?3+Math.random()*2:7+Math.random()*6)+'s';hearts.appendChild(e);
+  e.addEventListener('animationend',()=>e.remove());}
+if(!reduce)setInterval(()=>heart(),900);
+const burst=()=>{for(let i=0;i<28;i++)setTimeout(()=>heart(Math.random()*100,true),i*45)};
+
+/* ---------- Screens ---------- */
+function go(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.id===id));
+  if(id==='s2')typeLetter(); if(id==='s5')burst();}
+document.querySelectorAll('[data-next]').forEach(b=>b.addEventListener('click',()=>{burst();go(b.dataset.next)}));
+
+/* ---------- Typing letter ---------- */
+const MSG=`Hey Gauri... ❤️
+
+Ek goshta sangu?
+
+Tu na khup vichar kartes. Kadhikadhi chotya chotya goshtincha pan khup tension ghetes.
+
+Pan please, saglya goshti manala lavun gheu nakos.
+
+Life madhe sagla perfect asaylach pahije asa nahi na?
+
+Kadhi kahi goshti aaplya manasarkhya hot nahit, kadhi mood off hoto, kadhi kahi kalji vatate... pan tyamule tuzha sundar smile harvu deu nakos.
+
+Tu khup special ahes. Tujha hasna, tuzha bolna ani tuzhi ti cute smile khup precious aahe.
+
+Please स्वतःची काळजी घेत जा. स्वतःवर विश्वास ठेव. प्रत्येक गोष्ट एकटीने मनात ठेवू नकोस.
+
+Ani ho...
+
+Overthinking la thoda break de madam! 😂❤️
+
+Tula sagla ekach divshi solve karaychi garaj nahi.
+
+Take a deep breath.
+Smile a little.
+And remember, you deserve all the happiness in this world.
+
+One last thing...
+
+Tuzha smile khup sundar aahe, so please don't let unnecessary thoughts steal it.
+
+Always keep smiling, Gauri! ❤️🥹`;
+let timer=null, typed=false;
+const letter=$('#letter'), chars=[...MSG];
+function finish(){clearTimeout(timer);letter.textContent=MSG;letter.classList.add('done');
+  $('#toCards').classList.remove('hidden');$('#skipHint').classList.add('hidden');}
+function typeLetter(){if(typed)return;typed=true;let i=0;
+  (function step(){if(i>=chars.length)return finish();
+    const c=chars[i++];letter.textContent=chars.slice(0,i).join('');letter.scrollTop=letter.scrollHeight;
+    timer=setTimeout(step,reduce?2:/[.?!\n]/.test(c)?260:/[,…]/.test(c)?120:38);})();}
+letter.addEventListener('click',finish);
+
+/* ---------- Cards ---------- */
+const CARDS=['You are stronger than you think. ❤️','Everything will be okay, take your time.',"Don't overthink everything, beautiful.",
+ 'You deserve peace, happiness and lots of smiles.','Never forget how special you are! 🥹'];
+const stack=$('#stack'); let left=CARDS.length;
+CARDS.slice().reverse().forEach((t,i)=>{const b=document.createElement('button');b.className='card';b.textContent=t;
+  const k=CARDS.length-1-i;b.style.transform=`rotate(${(k%2?1:-1)*k*2.2}deg) translateY(${k*4}px)`;
+  b.addEventListener('click',()=>{b.classList.add('gone');heart(50,true);heart(30,true);heart(70,true);
+    if(--left===0){$('#cardHint').classList.add('hidden');setTimeout(()=>$('#toGift').classList.remove('hidden'),500);}});
+  stack.appendChild(b);});
+
+/* ---------- Gift ---------- */
+$('#gift').addEventListener('click',e=>{e.currentTarget.classList.add('open');burst();
+  setTimeout(()=>{$('#gift').classList.add('hidden');$('#giftTitle').classList.add('hidden');$('#reveal').classList.remove('hidden');},700);});
+$('#smile').addEventListener('click',()=>go('s5'));
+$('#again').addEventListener('click',()=>location.reload());
+
+/* ---------- Music (generated, no file, starts only on tap) ---------- */
+let ac,playing=false,loop;
+const NOTES=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,783.99,659.25,587.33,523.25];
+function note(f,t,d){const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=f;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.09,t+.05);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+  o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d);}
+function bar(){const t=ac.currentTime+.05;NOTES.forEach((f,i)=>note(f,t+i*.55,1.6));}
+$('#music').addEventListener('click',e=>{const b=e.currentTarget;
+  if(!ac)ac=new(window.AudioContext||window.webkitAudioContext)();
+  if(!playing){ac.resume();bar();loop=setInterval(bar,NOTES.length*550);playing=true;b.classList.add('on');b.textContent='❚❚';b.setAttribute('aria-label','Pause music');}
+  else{clearInterval(loop);ac.suspend().then(()=>ac.resume()).catch(()=>{});ac.close();ac=null;playing=false;b.classList.remove('on');b.textContent='♪';b.setAttribute('aria-label','Play music');}});
+})();
+
+</script>
+</body>
+</html>
